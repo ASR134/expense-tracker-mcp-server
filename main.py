@@ -74,6 +74,19 @@ def summarise(start_date: str, end_date: str, category: tuple[str,...] = ()):
         return [dict(zip(cols, r)) for r in cur.fetchall()]
 
 
+@mcp.tool()
+def list_categories():
+    """List all the distinct categories of expenses in database"""
+    with sqlite3.connect(DB_PATH) as c:
+        cur = c.execute(
+            """
+            SELECT DISTINCT category FROM expenses
+            ORDER BY category
+            """
+        )
+        cols = [d[0] for d in cur.description]
+        return [dict(zip(cols, r)) for r in cur.fetchall()]
+
 
 @mcp.resource("expense://categories", mime_type="application/json")
 def categories():
