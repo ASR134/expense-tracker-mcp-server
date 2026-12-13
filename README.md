@@ -5,6 +5,10 @@ A lightweight local [MCP](https://modelcontextprotocol.io) server for tracking p
 - Data is stored locally in a SQLite database (`expenses.db`) — no external services, no accounts
 - Everything runs on your own machine; mcp host talks to it only over the local connection you set up below
 
+## Demo
+
+https://github.com/user-attachments/assets/5e8326e6-4d50-4f7c-8cc8-0a07ce38ea4b
+
 ## Requirements
 
 - Python 3.10+
