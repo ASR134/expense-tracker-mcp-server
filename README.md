@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/5e8326e6-4d50-4f7c-8cc8-0a07ce38ea4b
    cd expense-tracker-mcp-server
    ```
 
-2. **Create a virtual environment and install dependencies**
+2. **Install uv and  dependencies**
 
    ```bash
    pip install uv
